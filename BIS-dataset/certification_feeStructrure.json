@@ -1,0 +1,49 @@
+{
+  "application_fee_MSC": {
+    "large_industrial_enterprise": "₹1,000",
+    "medium_micro_small_industrial_enterprise": "₹500",
+    "government_organization": "₹500"
+  },
+  "audit_fee_MSC": {
+    "india": {
+      "large_industrial_enterprise": "₹12,000 per man-day",
+      "medium_small_industrial_enterprise": "₹9,000 per man-day",
+      "government_organization": "₹9,000 per man-day",
+      "micro_enterprise": "₹3,000 per man-day"
+    },
+    "outside_india": {
+      "per_man_day": "₹12,000",
+      "note": "Licensee bears all audit-related expenses"
+    }
+  },
+  "license_fee_MSC": {
+    "large_enterprise": "₹2,000",
+    "medium_small_enterprise": "₹1,000",
+    "micro_enterprise": "₹200",
+    "additional_service_center": "50% extra fee per additional site"
+  },
+  "application_fee_process_certification": {
+    "government_organization": "₹500",
+    "large_enterprise": "₹1,000",
+    "medium_micro_small_enterprise": "₹500"
+  },
+  "audit_fee_process_certification": {
+    "government_organization": "₹9,000",
+    "large_enterprise": "₹12,000",
+    "medium_small_enterprise": "₹9,000",
+    "micro_enterprise": "₹3,000",
+    "note": "Travel and stay expenses borne by applicant"
+  },
+  "license_fee_process_certification": {
+    "large_enterprise": "₹2,000",
+    "medium_small_enterprise": "₹1,000",
+    "micro_enterprise": "₹200",
+    "additional_site": "50% extra fee"
+  },
+  "fee_flexibility": {
+    "second_application": "No fee",
+    "travel_discount": "Possible if travel cost lower",
+    "social_institutions_license_fee": "No fee"
+  },
+  "last_updated": "April 15, 2026"
+}

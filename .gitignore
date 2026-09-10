@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+ppp/
+.codex
+
+team_results.json
+*.tmp
+.env
+.venv/
+*.pyc

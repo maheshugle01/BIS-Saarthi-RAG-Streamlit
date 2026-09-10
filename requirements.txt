@@ -1,0 +1,29 @@
+# BIS Saarthi — Python dependencies
+# Install: .venv\Scripts\pip.exe install -r requirements.txt
+
+# UI
+streamlit
+
+# PDF parsing (preprocessing only)
+pypdf
+
+# Embeddings (loaded only when Qdrant is available)
+sentence-transformers
+numpy
+torch
+tqdm
+
+# Vector store
+qdrant-client
+
+# Knowledge graph
+neo4j
+
+# Lexical retrieval
+rank-bm25
+
+# LLM / reranking / classification
+cohere
+
+# Environment config
+python-dotenv
